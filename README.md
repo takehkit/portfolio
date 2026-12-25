@@ -6,4 +6,4 @@
 | テーマ | 内容 | 使ったもの |
 |---|---|---|
 | failure-prediction | 公開データから故障の確率を出し、見逃しと誤報のコストが最小になるしきい値を決める | Python、LightGBM、SHAP |
-| sensor-pipeline | 温度・湿度・気圧・照度を10秒ごとに自動で集め、データベースに貯めてグラフで見る | ESP32、MQTT、Linux、Docker、PostgreSQL、Grafana |
+| [sensor-pipeline](sensor-pipeline/) | 温度・湿度・気圧・照度を10秒ごとに自動で集め、データベースに貯めてグラフで見る | ESP32、MQTT、Linux、Docker、PostgreSQL、Grafana |
