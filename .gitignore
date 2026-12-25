@@ -1,0 +1,6 @@
+# データは UCI から各自取得する(README 参照)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
